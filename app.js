@@ -44,7 +44,7 @@
           en.target.classList.add('is-in');
           reveal.unobserve(en.target);
         });
-      }, { root: book, rootMargin: '95% 0px 95% 0px' })
+      }, { root: book, rootMargin: '40% 0px 40% 0px' })
     : null;
 
   sheets.forEach(function (s) {
